@@ -81,7 +81,7 @@ Develop a React UI that allows users to interact with the bottle deposit system.
 
 #### **🔹 UI Components**
 
-Preferably please use scss and BEM methodology for styling.
+Use scss and BEM methodology for styling!
 
 1. **Bottle Return Form**
 
