@@ -10,7 +10,7 @@ You will need to:
 - Develop a React frontend for submitting and viewing bottle returns.
 - Use an API Key for authentication.
 - Use Git with **conventional commits**.
-- Provide a **Dockerized** solution.
+- Provide a **Dockerized** solution for the backend _and_ the frontend.
 - Write basic tests.
 - If you use any generative tools (like chatgpt, or other llms), please note it.
 
