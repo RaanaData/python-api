@@ -10,7 +10,7 @@ You will need to:
 - Develop a React frontend for submitting and viewing bottle returns.
 - Use an API Key for authentication.
 - Use Git with **conventional commits**.
-- Provide a **Dockerized** solution.
+- Provide a **Dockerized** solution for the backend _and_ the frontend.
 - Write basic tests.
 - If you use any generative tools (like chatgpt, or other llms), please note it.
 
@@ -81,7 +81,7 @@ Develop a React UI that allows users to interact with the bottle deposit system.
 
 #### **🔹 UI Components**
 
-Preferably please use scss and BEM methodology for styling.
+Use scss and BEM methodology for styling!
 
 1. **Bottle Return Form**
 
