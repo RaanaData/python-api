@@ -1,0 +1,78 @@
+.dashboard {
+  padding: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  font-family: sans-serif;
+
+  .dashboard__header {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+
+  .dashboard__title {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.dashboard__user {
+    .dashboard__email {
+    font-weight: bold;
+  }
+
+
+  .dashboard__logout {
+    background-color: #ff5757;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 0 10px;
+  }
+}
+
+}
+
+
+.dashboard__form {
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+
+  .dashboard__form-title {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.dashboard__form-field {
+  margin-bottom: 1rem;
+}
+
+.dashboard__form-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.dashboard__form-input {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.dashboard__form-button {
+  background-color: #007bff;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+}
+
+
+}
+
