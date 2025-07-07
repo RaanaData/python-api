@@ -19,7 +19,6 @@ const AddNewBottle = () => {
             .then((data) => setTypes(data))
             .catch((err) => console.log("Failed to catch types:", err))
     }, [])
-    //end Fetching type
 
     const [brand, setBrand] = useState('');
     const [type, setType] = useState('');
@@ -32,8 +31,8 @@ const AddNewBottle = () => {
         e.preventDefault();
 
         const timestamp = new Date().toISOString();
-        const user_id = localStorage.getItem('user_id');
-        const newBottle = { user_id, brand, type, deposit_value: parseFloat(deposit_value), barcode, timestamp };
+      const user_id = localStorage.getItem('user_id');
+        const newBottle = { user_id, brand, type: type.toLowerCase(), deposit_value: parseFloat(deposit_value), barcode, timestamp };
        
         try {
           await dispatch(addBottle(newBottle)).unwrap()
