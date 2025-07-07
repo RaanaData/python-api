@@ -26,6 +26,10 @@ pytest
 cd frontend react
 npm test
 
+# Assumptions
+- Each user is identified by their email stored in localStorage and used for user_id.
+- I used an API key authentication for simplicity in this assignment. In a real-world project, I would use OAuth2 or JWT for more secure and flexible authentication.
+
 # AI Assistance (Chatgpt)
 
 ## Frontend Testing:
