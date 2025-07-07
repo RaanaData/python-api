@@ -41,7 +41,7 @@ def get_bottles():
 
 @app.get("/bottletypes")
 def get_bottle_types():
-    return ["plastic", "glass", "metal"]
+    return ["Plastic", "Glass", "Metal"]
 
 @app.get("/balance/{user_id}")
 def get_balance(user_id: str):

@@ -1,8 +1,8 @@
-# Use a slim version of Python
-FROM python:3.11-slim
+# Python Version
+FROM python:3.11.3
 
 # Set the working directory inside the container
-WORKDIR /app
+WORKDIR /backend
 
 # Copy requirements and install dependencies
 COPY requirements.txt .
