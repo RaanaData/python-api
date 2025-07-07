@@ -31,7 +31,7 @@ const AddNewBottle = () => {
         e.preventDefault();
 
         const timestamp = new Date().toISOString();
-      const user_id = localStorage.getItem('user_id');
+        const user_id = localStorage.getItem('user_id');
         const newBottle = { user_id, brand, type: type.toLowerCase(), deposit_value: parseFloat(deposit_value), barcode, timestamp };
        
         try {
@@ -106,7 +106,7 @@ const AddNewBottle = () => {
         <button className="bottle-form__button" type="submit">
           Submit
         </button>
-        <p className="bottle-form__error">{error}</p>
+          {error && <p className="bottle-form__error">{error}</p>}
     </form>
     <BottlesList></BottlesList>
     </div>
