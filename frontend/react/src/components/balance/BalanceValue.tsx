@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
-import { useDispatch, useSelector } from "react-redux";
+import { useSelector } from "react-redux";
 import { fetchBalance, redeemBalance } from "../../slices/balanceSlice";
 import './BalanceValue.scss';
+import { useAppDispatch } from '../../store/hooks';
 
 const BalanceValue = () => {
-    const dispatch = useDispatch();
+    const dispatch = useAppDispatch();
     const { list, loading, error } = useSelector((state) => state.balance);
     const [isRedeemed, setIsRedeemed] = useState(false);
     const [showMessage, setShowMessage] = useState(false)

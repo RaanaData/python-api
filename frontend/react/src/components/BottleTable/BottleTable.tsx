@@ -1,11 +1,12 @@
 import { useEffect } from "react";
-import { useDispatch, useSelector } from "react-redux";
+import { useSelector } from "react-redux";
 import { fetchBottle } from "../../slices/bottleSlice";
 import "./BottleTable.scss";
 import BalanceValue from "../balance/BalanceValue";
+import { useAppDispatch } from '../../store/hooks';
 
 const BottlesList = () => {
-    const dispatch = useDispatch();
+    const dispatch = useAppDispatch();
 
     const { list: bottles, loading, error } = useSelector((state) => state.bottles);
 
