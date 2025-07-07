@@ -1,13 +1,12 @@
 import React, { useEffect, useState } from "react";
-import { useDispatch } from "react-redux";
 import { addBottle } from "../../slices/bottleSlice";
 import './BottleForm.scss';
 import BottlesList from "../BottleTable/BottleTable";
 import { fetchBalance } from "../../slices/balanceSlice";
-
+import { useAppDispatch } from '../../store/hooks';
 
 const AddNewBottle = () => {
-    const dispatch = useDispatch();
+    const dispatch = useAppDispatch();
     
 
     // TypeState
@@ -29,6 +28,7 @@ const AddNewBottle = () => {
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
+        setError('');
 
         const timestamp = new Date().toISOString();
         const user_id = localStorage.getItem('user_id');
