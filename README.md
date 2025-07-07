@@ -26,10 +26,10 @@ pytest
 cd frontend react
 npm test
 
-## AI Assistance (Chatgpt)
+# AI Assistance (Chatgpt)
 
-# Frontend Testing:
+## Frontend Testing:
 -- AI was used to help install and configure Jest properly for React + Vite, as I encountered compatibility issues.
 
-# BEM Naming : 
+## BEM Naming : 
 -- AI supported me in structuring CSS class names using the BEM methodology and organizing class names.
