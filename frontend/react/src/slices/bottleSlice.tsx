@@ -52,13 +52,7 @@ export const addBottle = createAsyncThunk<Bottle, Bottle>('bottle/addBottle',asy
 const bottleSlice = createSlice({
     name: 'bottles',
     initialState: initialState,
-    reducers: {
-        resetBottleState(state) {
-        state.list = [];
-        state.loading = false;
-        state.error = null;
-    }
-    },
+    reducers: {},
     extraReducers: (build) => {
         build.addCase(fetchBottle.pending, (state) => {
             state.loading = true;
@@ -89,7 +83,6 @@ const bottleSlice = createSlice({
     }
 })
 
-export const { resetBottleState } = bottleSlice.actions;
 export default bottleSlice.reducer;
 
 

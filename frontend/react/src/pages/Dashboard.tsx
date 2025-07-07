@@ -1,12 +1,8 @@
 import React, { useState, useEffect } from "react";
 import AddNewBottle from '../components/BottleForm/BottleForm'
 import "./Dashboard.scss";
-import { useDispatch } from "react-redux";
-import { resetBottleState } from "../slices/bottleSlice";
-
 
 const Dashboard = () => {
-    const dispatch = useDispatch();
 
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
@@ -29,7 +25,6 @@ const Dashboard = () => {
 
     const onLogOut = () => {
         localStorage.removeItem('user_id')
-        dispatch(resetBottleState())
         setEmail('')
         setPassword('')
         setIsloggedIn(false)
